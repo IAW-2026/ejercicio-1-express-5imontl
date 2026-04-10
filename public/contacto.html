@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Contacto</h1>
+        <p>¿Tienes alguna duda sobre este proyecto? ¡Escríbenos!</p>
+        
+        <div style="margin: 20px 0; text-align: left; font-size: 0.9rem; color: #ccc;">
+            <p>📍 <strong>Dirección:</strong> Av. Siempre Viva 742, Springfield</p>
+            <p>📞 <strong>Teléfono:</strong> +54 12 3456-78910</p>
+            <p>📧 <strong>Email:</strong> interview_me@domain.com</p>
+        </div>
+
+        <hr>
+
+        <form id="form-contacto" style="margin-top: 20px;">
+            <div style="margin-bottom: 10px;">
+                <input type="text" placeholder="Tu nombre" required 
+                    style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #555; background: #222; color: white; box-sizing: border-box;">
+            </div>
+            <div style="margin-bottom: 10px;">
+                <textarea placeholder="Tu mensaje" required 
+                    style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #555; background: #222; color: white; height: 80px; box-sizing: border-box;"></textarea>
+            </div>
+            <button type="submit" style="width: 100%;">Enviar mensaje</button>
+        </form>
+
+        <div id="mensaje-exito" style="display: none; margin-top: 20px;">
+            <p style="color: #61dafb; font-weight: bold;">🚀 ¡Mensaje enviado con éxito!</p>
+            <p>Gracias por contactarnos, te responderemos pronto.</p>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <a href="/" style="color: #61dafb; text-decoration: none;">← Volver al inicio</a>
+        </div>
+    </div>
+
+    <footer>
+        <nav>
+            <a href="/acerca" class="btn-link">Acerca de</a>
+            <a href="/contacto" class="btn-link">Contacto</a>
+        </nav>
+    </footer>
+
+    <script>
+        const formulario = document.getElementById('form-contacto');
+        const mensajeExito = document.getElementById('mensaje-exito');
+
+        formulario.addEventListener('submit', (event) => {
+     
+            event.preventDefault(); 
+
+            formulario.style.display = 'none';
+   
+            mensajeExito.style.display = 'block';
+            
+            console.log("Formulario enviado correctamente (Simulación)");
+        });
+    </script>
+
+
+</body>
+</html>
+
